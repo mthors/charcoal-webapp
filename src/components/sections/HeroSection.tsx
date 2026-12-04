@@ -157,17 +157,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       <div ref={bgIntroRef} className="absolute inset-0 z-0 pointer-events-none">
         <ParallaxImage
           src="/images/hero/hero-charcoal-briquettes.webp"
-          alt="Indonesian matte black coconut charcoal briquette cubes on dark basalt stone"
+          alt="Dense bed of black charcoal briquettes glowing intensely red-hot and orange from within"
           priority
           speed={16}
           scaleFrom={1.08}
           scaleTo={1.16}
           className="w-full h-full"
-          imgClassName="opacity-80 object-bottom"
+          imgClassName="opacity-100 object-center"
         />
-        {/* Layered dark atmospheric scrim for WCAG AA legibility across entire center */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#080A07]/80 via-[#080A07]/55 to-[#080A07]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,10,7,0.45)_0%,rgba(8,10,7,0.82)_100%)]" />
+        {/* Subtle top/bottom edge feathers for header legibility and seamless transition into #about */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#080A07]/50 via-transparent via-30% to-[#080A07]" />
+        {/* Localized center radial backdrop behind typography only, keeping surrounding red-hot briquettes at full intensity */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_42%_at_50%_50%,rgba(8,10,7,0.72)_0%,rgba(8,10,7,0.38)_54%,transparent_100%)]" />
         {/* Subtle ambient ember warmth layer (paused off-screen, disabled on reduced motion) */}
         <div
           ref={ambientEmberRef}
