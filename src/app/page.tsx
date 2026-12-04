@@ -11,6 +11,7 @@ import { GallerySection } from "@/components/sections/GallerySection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { WhatsAppModal } from "@/components/ui/WhatsAppModal";
+import { BackToTopButton } from "@/components/ui/BackToTopButton";
 import { MotionProvider } from "@/components/motion/MotionProvider";
 
 export default function HomePage() {
@@ -56,6 +57,9 @@ export default function HomePage() {
 
       {/* Site Footer */}
       <SiteFooter />
+
+      {/* Floating Back to Top Widget */}
+      <BackToTopButton />
 
       {/* Accessible Consultation Modal */}
       <WhatsAppModal
