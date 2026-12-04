@@ -36,14 +36,14 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg p-6 sm:p-8 bg-[#151B13] border border-[rgba(224,215,184,0.2)] rounded-xl shadow-2xl text-[#F1EFE7]"
+        className="relative w-full max-w-lg p-6 sm:p-8 bg-[#161E15] border border-[rgba(235,224,198,0.2)] rounded-xl shadow-2xl text-[#F2EEE5]"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close modal"
-          className="absolute top-4 right-4 min-w-[44px] min-h-[44px] flex items-center justify-center text-[#A8AA9D] hover:text-[#F2F0E8] hover:bg-white/5 rounded-lg transition-colors"
+          className="absolute top-4 right-4 min-w-[44px] min-h-[44px] flex items-center justify-center text-[#B8B0A0] hover:text-[#F2EEE5] hover:bg-white/5 rounded-lg transition-colors"
         >
           <svg
             className="w-5 h-5"
@@ -58,7 +58,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
         </button>
 
         <div className="flex items-center gap-3 mb-4">
-          <div className="w-10 h-10 rounded-full bg-[#C5A34A]/10 border border-[#C5A34A]/30 flex items-center justify-center text-[#C5A34A]">
+          <div className="w-10 h-10 rounded-full bg-[#D6AD4D]/12 border border-[#D6AD4D]/35 flex items-center justify-center text-[#D6AD4D]">
             <svg
               className="w-5 h-5"
               viewBox="0 0 24 24"
@@ -69,10 +69,10 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
             </svg>
           </div>
           <div>
-            <h3 id="wa-modal-title" className="text-lg font-semibold text-[#F1EFE7]">
+            <h3 id="wa-modal-title" className="text-lg font-semibold text-[#F2EEE5]">
               WhatsApp Direct Consultation
             </h3>
-            <p className="text-xs text-[#A7A79A]">Export &amp; OEM Sourcing Desk</p>
+            <p className="text-xs text-[#B8B0A0]">Export &amp; OEM Sourcing Desk</p>
           </div>
         </div>
 
@@ -87,7 +87,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-[#C5A34A] text-[#080A07] font-semibold text-sm hover:bg-[#D8BD75] transition-colors cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-[#D6AD4D] text-[#0A0C09] font-semibold text-sm hover:bg-[#E4C472] transition-colors cursor-pointer"
             >
               <span>Open WhatsApp Conversation</span>
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -97,21 +97,21 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
           </div>
         ) : (
           <div>
-            <div className="p-4 rounded-lg bg-[#20251D] border border-[rgba(224,215,184,0.12)] mb-5 text-sm">
-              <span className="inline-block px-2 py-0.5 mb-2 text-xs font-semibold rounded bg-[#C5A34A]/20 text-[#C5A34A] uppercase tracking-wider">
+            <div className="p-4 rounded-lg bg-[#1E281C] border border-[rgba(235,224,198,0.14)] mb-5 text-sm">
+              <span className="inline-block px-2 py-0.5 mb-2 text-xs font-semibold rounded bg-[#D6AD4D]/20 text-[#D6AD4D] uppercase tracking-wider">
                 Pending Owner Verification
               </span>
-              <p className="text-[#A7A79A] text-xs leading-relaxed">
-                The official WhatsApp business number has not yet been registered in <code className="text-[#C5A34A]">siteConfig.contact.whatsappNumber</code>.
+              <p className="text-[#B8B0A0] text-xs leading-relaxed">
+                The official WhatsApp business number has not yet been registered in <code className="text-[#D6AD4D]">siteConfig.contact.whatsappNumber</code>.
               </p>
-              <p className="text-[#A7A79A] text-xs mt-2">
+              <p className="text-[#B8B0A0] text-xs mt-2">
                 Once supplied by the owner in international digits-only format, clicking this consultation trigger will automatically initiate a direct buyer conversation on WhatsApp.
               </p>
             </div>
             <button
               type="button"
               onClick={onClose}
-              className="w-full py-3 px-5 rounded-lg border border-[rgba(224,215,184,0.2)] text-[#F1EFE7] hover:bg-white/5 transition-colors text-sm font-medium cursor-pointer"
+              className="w-full py-3 px-5 rounded-lg border border-[rgba(235,224,198,0.22)] text-[#F2EEE5] hover:bg-white/5 transition-colors text-sm font-medium cursor-pointer"
             >
               Understood, Close Preview
             </button>

@@ -151,7 +151,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       ref={sectionRef}
       id="home"
       aria-label="Hero"
-      className="relative min-h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden bg-[#080A07]"
+      className="relative min-h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden bg-[#0A0C09]"
     >
       {/* Full-bleed cinematic charcoal background */}
       <div ref={bgIntroRef} className="absolute inset-0 z-0 pointer-events-none">
@@ -166,14 +166,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
           imgClassName="opacity-100 object-center"
         />
         {/* Subtle top/bottom edge feathers for header legibility and seamless transition into #about */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#080A07]/50 via-transparent via-30% to-[#080A07]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0C09]/50 via-transparent via-30% to-[#0A0C09]" />
         {/* Localized center radial backdrop behind typography only, keeping surrounding red-hot briquettes at full intensity */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_42%_at_50%_50%,rgba(8,10,7,0.72)_0%,rgba(8,10,7,0.38)_54%,transparent_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_42%_at_50%_50%,rgba(10,12,9,0.72)_0%,rgba(10,12,9,0.38)_54%,transparent_100%)]" />
         {/* Subtle ambient ember warmth layer (paused off-screen, disabled on reduced motion) */}
         <div
           ref={ambientEmberRef}
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-[-12%] mx-auto w-[72vw] max-w-[820px] h-[38vh] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(230,90,34,0.38)_0%,rgba(197,163,74,0.12)_45%,transparent_75%)] blur-3xl opacity-15 pointer-events-none"
+          className="absolute inset-x-0 bottom-[-12%] mx-auto w-[72vw] max-w-[820px] h-[38vh] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(228,90,50,0.34)_0%,rgba(214,173,77,0.12)_45%,transparent_75%)] blur-3xl opacity-15 pointer-events-none"
         />
       </div>
 
@@ -184,21 +184,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       >
         <p
           data-hero-reveal
-          className="text-xs sm:text-[13px] uppercase tracking-[0.26em] font-semibold text-[#C5A34A] mb-6"
+          className="text-xs sm:text-[13px] uppercase tracking-[0.26em] font-semibold text-[#D6AD4D] mb-6"
         >
           Indonesian Charcoal Manufacturer
         </p>
 
         <h1
           data-hero-reveal
-          className="text-[clamp(2.6rem,6.8vw,5.75rem)] font-medium tracking-[-0.025em] text-[#F2F0E8] leading-[1.06] mb-7"
+          className="text-[clamp(2.6rem,6.8vw,5.75rem)] font-medium tracking-[-0.025em] text-[#F2EEE5] leading-[1.06] mb-7"
         >
           Pure coconut charcoal, crafted for global brands.
         </h1>
 
         <p
           data-hero-reveal
-          className="text-base sm:text-lg text-[#D8D7CE] leading-[1.65] max-w-xl mb-11 font-normal"
+          className="text-base sm:text-lg text-[#E5DFD2] leading-[1.65] max-w-xl mb-11 font-normal"
         >
           Direct Indonesian manufacturing for shisha, barbecue, and custom OEM private-label briquettes.
         </p>
@@ -210,14 +210,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
           <button
             type="button"
             onClick={onOpenWhatsApp}
-            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-[#080A07] bg-[#C5A34A] hover:bg-[#D8BD75] active:scale-[0.99] transition-all duration-200"
+            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-[#0A0C09] bg-[#D6AD4D] hover:bg-[#E4C472] active:scale-[0.99] transition-all duration-200 shadow-[0_6px_26px_rgba(214,173,77,0.22)]"
           >
             Discuss Requirements on WhatsApp
           </button>
 
           <a
             href="#about"
-            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium tracking-wide text-[#F2F0E8] border border-[rgba(224,215,184,0.3)] bg-[#080A07]/45 hover:bg-[#151B13]/80 hover:border-[#C5A34A]/60 transition-all duration-200"
+            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium tracking-wide text-[#F2EEE5] border border-[rgba(235,224,198,0.34)] bg-[#0A0C09]/50 hover:bg-[#161E15]/85 hover:border-[#D6AD4D]/70 transition-all duration-200"
           >
             View Our Craft
           </a>
@@ -229,13 +229,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
         ref={scrollCueRef}
         href="#about"
         aria-label="Scroll to manufacturer introduction"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-[#A8AA9D] hover:text-[#F2F0E8] transition-colors min-h-[44px] justify-center px-4"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-[#B8B0A0] hover:text-[#F2EEE5] transition-colors min-h-[44px] justify-center px-4"
       >
         <span className="text-[11px] uppercase tracking-[0.22em]">Scroll</span>
         <span
           ref={scrollLineRef}
           aria-hidden="true"
-          className="block w-px h-8 bg-gradient-to-b from-[#C5A34A] to-transparent"
+          className="block w-px h-8 bg-gradient-to-b from-[#D6AD4D] to-transparent"
         />
       </a>
     </section>

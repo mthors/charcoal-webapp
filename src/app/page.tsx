@@ -26,7 +26,7 @@ export default function HomePage() {
 
   return (
     <MotionProvider>
-      <div className="min-h-screen flex flex-col bg-[#080A07] text-[#F2F0E8] selection:bg-[#C5A34A] selection:text-[#080A07]">
+      <div className="min-h-screen flex flex-col bg-[#0A0C09] text-[#F2EEE5] selection:bg-[#D6AD4D] selection:text-[#0A0C09]">
       {/* Sticky Adaptable Header */}
       <SiteHeader onOpenWhatsApp={handleOpenWhatsApp} />
 

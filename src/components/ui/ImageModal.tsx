@@ -40,7 +40,7 @@ export const ImageModal: React.FC<ImageModalProps> = ({
       onClick={onClose}
     >
       <div
-        className="relative max-w-5xl max-h-[90vh] overflow-hidden rounded-xl border border-[rgba(224,215,184,0.2)] bg-[#080A07]"
+        className="relative max-w-5xl max-h-[90vh] overflow-hidden rounded-xl border border-[rgba(235,224,198,0.2)] bg-[#0A0C09]"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -59,7 +59,7 @@ export const ImageModal: React.FC<ImageModalProps> = ({
           alt={imageAlt}
           className="w-auto h-auto max-h-[85vh] object-contain rounded-xl"
         />
-        <div className="p-4 bg-[#151B13] border-t border-[rgba(224,215,184,0.1)] text-xs text-[#A7A79A] text-center">
+        <div className="p-4 bg-[#161E15] border-t border-[rgba(235,224,198,0.12)] text-xs text-[#B8B0A0] text-center">
           {imageAlt}
         </div>
       </div>

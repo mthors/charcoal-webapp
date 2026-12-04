@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  /* Core Palette (DESIGN.md) */
-  --color-bg: #080a07;
-  --color-bg-elevated: #10150f;
-  --color-surface: #151b13;
-  --color-surface-strong: #1c2419;
-  --color-text: #f2f0e8;
-  --color-text-muted: #a8aa9d;
-  --color-text-subtle: #777d70;
-  --color-gold: #c5a34a;
-  --color-gold-soft: #d8bd75;
-  --color-ember: #e65a22;
-  --color-border: rgba(224, 215, 184, 0.14);
-  --color-overlay: rgba(4, 6, 4, 0.58);
+  /* Core Palette (M1A Revision 5 — Warm Charcoal, Deep Forest & Brass) */
+  --color-bg: #0a0c09;
+  --color-bg-elevated: #111711;
+  --color-surface: #161e15;
+  --color-surface-strong: #1e281c;
+  --color-text: #f2eee5;
+  --color-text-muted: #b8b0a0;
+  --color-text-subtle: #8d8677;
+  --color-gold: #d6ad4d;
+  --color-gold-soft: #e4c472;
+  --color-ember: #e45a32;
+  --color-border: rgba(235, 224, 198, 0.14);
+  --color-overlay: rgba(10, 12, 9, 0.62);
 
   /* Motion Tokens (DESIGN.md) */
   --motion-fast: 180ms;

@@ -79,8 +79,8 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled || mobileMenuOpen
-          ? "bg-[#080A07]/92 backdrop-blur-md border-b border-[rgba(224,215,184,0.12)] py-3.5"
-          : "bg-gradient-to-b from-[#080A07]/75 to-transparent py-5"
+          ? "bg-[#0A0C09]/92 backdrop-blur-md border-b border-[rgba(235,224,198,0.14)] py-3.5"
+          : "bg-gradient-to-b from-[#0A0C09]/75 to-transparent py-5"
       }`}
     >
       <div className="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between gap-6">
@@ -88,7 +88,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, "#home")}
-          className="inline-flex items-center gap-3 min-h-[44px] text-[#F2F0E8] hover:text-white transition-colors"
+          className="inline-flex items-center gap-3 min-h-[44px] text-[#F2EEE5] hover:text-[#FFFBF2] transition-colors"
         >
           <span className="text-base sm:text-lg font-semibold tracking-tight">
             {siteConfig.name}
@@ -107,14 +107,14 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
                   onClick={(e) => handleNavClick(e, item.href)}
                   className={`text-sm font-medium transition-colors py-2 relative ${
                     isActive
-                      ? "text-[#F2F0E8]"
-                      : "text-[#A8AA9D] hover:text-[#F2F0E8]"
+                      ? "text-[#F2EEE5]"
+                      : "text-[#B8B0A0] hover:text-[#F2EEE5]"
                   }`}
                 >
                   {item.name}
                   <span
                     aria-hidden="true"
-                    className={`absolute left-0 right-0 bottom-0 h-px bg-[#C5A34A] transition-opacity duration-200 ${
+                    className={`absolute left-0 right-0 bottom-0 h-px bg-[#D6AD4D] transition-opacity duration-200 ${
                       isActive ? "opacity-100" : "opacity-0"
                     }`}
                   />
@@ -126,7 +126,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
           <button
             type="button"
             onClick={onOpenWhatsApp}
-            className="min-h-[44px] inline-flex items-center justify-center px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#F2F0E8] border border-[rgba(224,215,184,0.28)] hover:border-[#C5A34A] hover:text-[#D8BD75] transition-colors"
+            className="min-h-[44px] inline-flex items-center justify-center px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#F2EEE5] border border-[rgba(214,173,77,0.45)] bg-[#0A0C09]/40 hover:border-[#D6AD4D] hover:bg-[#D6AD4D]/12 hover:text-[#E4C472] transition-colors"
           >
             WhatsApp
           </button>
@@ -137,7 +137,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
           <button
             type="button"
             onClick={onOpenWhatsApp}
-            className="hidden sm:inline-flex min-h-[44px] items-center justify-center px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#080A07] bg-[#C5A34A] hover:bg-[#D8BD75] transition-colors"
+            className="hidden sm:inline-flex min-h-[44px] items-center justify-center px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#0A0C09] bg-[#D6AD4D] hover:bg-[#E4C472] transition-colors"
           >
             WhatsApp
           </button>
@@ -148,7 +148,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation-drawer"
             aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-2 px-3.5 rounded-full border border-[rgba(224,215,184,0.22)] bg-[#10150F]/80 text-[#F2F0E8] hover:border-[#C5A34A] transition-colors"
+            className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-2 px-3.5 rounded-full border border-[rgba(235,224,198,0.24)] bg-[#111711]/85 text-[#F2EEE5] hover:border-[#D6AD4D] transition-colors"
           >
             <span className="text-xs font-medium tracking-wide">
               {mobileMenuOpen ? "Close" : "Menu"}
@@ -162,7 +162,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
         <nav
           id="mobile-navigation-drawer"
           aria-label="Mobile Navigation"
-          className="lg:hidden border-t border-[rgba(224,215,184,0.12)] bg-[#080A07] px-6 py-6 space-y-1 animate-fade-in"
+          className="lg:hidden border-t border-[rgba(235,224,198,0.14)] bg-[#0A0C09] px-6 py-6 space-y-1 animate-fade-in"
         >
           {navItems.map((item) => {
             const isActive = activeSection === item.id;
@@ -173,8 +173,8 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
                 onClick={(e) => handleNavClick(e, item.href)}
                 className={`flex items-center justify-between min-h-[48px] px-3 rounded-lg text-base font-medium transition-colors ${
                   isActive
-                    ? "text-[#C5A34A] bg-[#151B13]"
-                    : "text-[#F2F0E8] hover:bg-[#10150F]"
+                    ? "text-[#D6AD4D] bg-[#161E15]"
+                    : "text-[#F2EEE5] hover:bg-[#111711]"
                 }`}
               >
                 <span>{item.name}</span>
@@ -189,7 +189,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenWhatsApp }) => {
                 setMobileMenuOpen(false);
                 onOpenWhatsApp();
               }}
-              className="w-full min-h-[48px] flex items-center justify-center px-6 py-3 rounded-full bg-[#C5A34A] text-[#080A07] font-semibold text-sm hover:bg-[#D8BD75] transition-colors"
+              className="w-full min-h-[48px] flex items-center justify-center px-6 py-3 rounded-full bg-[#D6AD4D] text-[#0A0C09] font-semibold text-sm hover:bg-[#E4C472] transition-colors"
             >
               Discuss Requirements on WhatsApp
             </button>

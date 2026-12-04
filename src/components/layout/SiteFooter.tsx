@@ -41,17 +41,17 @@ export const SiteFooter: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#080A07] border-t border-[rgba(224,215,184,0.12)] py-14 text-left text-sm text-[#A8AA9D]">
+    <footer className="bg-[#0A0C09] border-t border-[rgba(235,224,198,0.14)] py-12 text-left text-sm text-[#B8B0A0]">
       <div className="max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="flex flex-col md:flex-row md:items-start justify-between gap-10 pb-10 border-b border-[rgba(224,215,184,0.1)]">
+        <div className="flex flex-col md:flex-row md:items-start justify-between gap-10 pb-8 border-b border-[rgba(235,224,198,0.12)]">
           <div className="max-w-sm space-y-3">
-            <span className="block text-base font-semibold text-[#F2F0E8]">
+            <span className="block text-base font-semibold text-[#F2EEE5]">
               {siteConfig.name}
             </span>
-            <p className="text-sm text-[#A8AA9D] leading-[1.65]">
+            <p className="text-sm text-[#B8B0A0] leading-[1.65]">
               Indonesian coconut charcoal briquette manufacturer for wholesale supply and OEM private-label brands.
             </p>
-            <p className="text-xs uppercase tracking-[0.16em] text-[#C5A34A]">
+            <p className="text-xs uppercase tracking-[0.16em] text-[#D6AD4D]">
               {siteConfig.location}
             </p>
           </div>
@@ -63,7 +63,7 @@ export const SiteFooter: React.FC = () => {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => handleNavClick(e, link.href)}
-                  className="min-h-[44px] inline-flex items-center text-sm text-[#A8AA9D] hover:text-[#F2F0E8] transition-colors"
+                  className="min-h-[44px] inline-flex items-center text-sm text-[#B8B0A0] hover:text-[#F2EEE5] transition-colors"
                 >
                   {link.name}
                 </a>
@@ -73,19 +73,19 @@ export const SiteFooter: React.FC = () => {
             <button
               type="button"
               onClick={scrollToTop}
-              className="min-h-[44px] self-start sm:self-auto inline-flex items-center text-xs uppercase tracking-[0.18em] text-[#C5A34A] hover:text-[#D8BD75] transition-colors font-semibold"
+              className="min-h-[44px] self-start sm:self-auto inline-flex items-center text-xs uppercase tracking-[0.18em] text-[#D6AD4D] hover:text-[#E4C472] transition-colors font-semibold"
             >
               Back to top
             </button>
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#A8AA9D]">
+        <div className="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#B8B0A0]">
           <p>
             &copy; {currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <p>
-            M1A Revision 2 Prototype. Unconfirmed company facts and specs remain marked as placeholders.
+            M1A Revision 5.1 Prototype. Unconfirmed company facts and specs remain marked as placeholders.
           </p>
         </div>
       </div>

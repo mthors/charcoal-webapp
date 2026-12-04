@@ -22,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang={siteConfig.language} className={`${manrope.variable} h-full`}>
-      <body className="min-h-full flex flex-col antialiased bg-[#080A07] text-[#F2F0E8]">
+      <body className="min-h-full flex flex-col antialiased bg-[#0A0C09] text-[#F2EEE5]">
         {children}
       </body>
     </html>
