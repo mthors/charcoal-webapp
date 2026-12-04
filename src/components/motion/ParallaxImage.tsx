@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -36,6 +36,7 @@ export const ParallaxImage: React.FC<ParallaxImageProps> = ({
 }) => {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
+  const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
     const wrapper = wrapperRef.current;
@@ -93,17 +94,26 @@ export const ParallaxImage: React.FC<ParallaxImageProps> = ({
   }, [speed, scaleFrom, scaleTo]);
 
   return (
-    <div ref={wrapperRef} className={`overflow-hidden ${className}`}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        ref={imgRef}
-        data-parallax-img="true"
-        src={src}
-        alt={alt}
-        loading={priority ? "eager" : "lazy"}
-        fetchPriority={priority ? "high" : "auto"}
-        className={`w-full h-full object-cover object-center will-change-transform ${imgClassName}`}
-      />
+    <div ref={wrapperRef} className={`overflow-hidden bg-[#10150F] ${className}`}>
+      {!hasError ? (
+        /* eslint-disable-next-line @next/next/no-img-element */
+        <img
+          ref={imgRef}
+          data-parallax-img="true"
+          src={src}
+          alt={alt}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : "auto"}
+          onError={() => setHasError(true)}
+          className={`w-full h-full object-cover object-center will-change-transform ${imgClassName}`}
+        />
+      ) : (
+        <div
+          role="img"
+          aria-label={alt}
+          className="w-full h-full bg-[radial-gradient(ellipse_at_center,#1C2419_0%,#080A07_100%)]"
+        />
+      )}
     </div>
   );
 };

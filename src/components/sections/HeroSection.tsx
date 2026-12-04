@@ -156,14 +156,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       {/* Full-bleed cinematic charcoal background */}
       <div ref={bgIntroRef} className="absolute inset-0 z-0 pointer-events-none">
         <ParallaxImage
-          src="/images/hero/hero-charcoal-briquettes.jpg"
-          alt="Glowing Indonesian coconut charcoal briquettes"
+          src="/images/hero/hero-charcoal-briquettes.webp"
+          alt="Indonesian matte black coconut charcoal briquette cubes on dark basalt stone"
           priority
           speed={16}
           scaleFrom={1.08}
           scaleTo={1.16}
           className="w-full h-full"
-          imgClassName="opacity-70"
+          imgClassName="opacity-80 object-bottom"
         />
         {/* Layered dark atmospheric scrim for WCAG AA legibility across entire center */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#080A07]/80 via-[#080A07]/55 to-[#080A07]" />

@@ -24,8 +24,8 @@ const productShapes: ProductShape[] = [
     summary:
       "Dense geometric cubes formed for steady heat and clean ash retention across extended sessions.",
     specStatus: "[DIMENSIONS & BURN SPECS PENDING CONFIRMATION]",
-    imageSrc: "/images/gallery/charcoal-macro-texture.jpg",
-    imageAlt: "Dense coconut charcoal briquette grain and cube structure",
+    imageSrc: "/images/products/product-cube-charcoal.webp",
+    imageAlt: "Matte black isometric coconut charcoal briquette cubes stacked on dark slate",
   },
   {
     id: "hexagonal",
@@ -35,8 +35,8 @@ const productShapes: ProductShape[] = [
     summary:
       "Extruded hexagonal logs with a hollow center channel designed for steady airflow and sustained grilling heat.",
     specStatus: "[DIAMETER & LENGTH SPECS PENDING CONFIRMATION]",
-    imageSrc: "/images/gallery/glowing-embers-macro.jpg",
-    imageAlt: "Glowing coconut charcoal embers for high-heat culinary grilling",
+    imageSrc: "/images/products/product-hexagonal-charcoal.webp",
+    imageAlt: "Extruded hexagonal coconut charcoal briquette logs with hollow center holes",
   },
   {
     id: "finger",
@@ -46,8 +46,8 @@ const productShapes: ProductShape[] = [
     summary:
       "Curved and cylindrical formats shaped to sit flush inside round heat management chambers.",
     specStatus: "[SEGMENT SIZES PENDING CONFIRMATION]",
-    imageSrc: "/images/gallery/black-industrial-texture.jpg",
-    imageAlt: "Smooth compressed coconut carbon briquette surface",
+    imageSrc: "/images/products/product-finger-kaloud-charcoal.webp",
+    imageAlt: "Curved Kaloud wedge segments and cylindrical finger coconut charcoal briquettes",
   },
   {
     id: "flat",
@@ -57,8 +57,8 @@ const productShapes: ProductShape[] = [
     summary:
       "Slim-profile briquettes engineered for faster ignition and stable placement on compact bowls.",
     specStatus: "[TABLET DIMENSIONS PENDING CONFIRMATION]",
-    imageSrc: "/images/gallery/kiln-fire.jpg",
-    imageAlt: "Controlled carbonization glow for uniform briquette density",
+    imageSrc: "/images/products/product-flat-tablet-charcoal.webp",
+    imageAlt: "Slim flat tablet coconut charcoal briquettes arranged on dark mesh",
   },
   {
     id: "custom",
@@ -68,8 +68,8 @@ const productShapes: ProductShape[] = [
     summary:
       "Bespoke extrusion dies and pressing profiles tailored to your brand's target market and packaging format.",
     specStatus: "[CUSTOM MOULD CAPABILITIES CONFIRMED ON INQUIRY]",
-    imageSrc: "/images/hero/hero-charcoal-briquettes.jpg",
-    imageAlt: "Custom-manufactured Indonesian coconut charcoal briquettes",
+    imageSrc: "/images/products/product-custom-oem-charcoal.webp",
+    imageAlt: "Assorted custom-moulded coconut charcoal briquette shapes on a sample tray",
   },
 ];
 
@@ -215,6 +215,9 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                   src={activeShape.imageSrc}
                   alt={activeShape.imageAlt}
                   loading="lazy"
+                  onError={(e) => {
+                    e.currentTarget.style.opacity = "0";
+                  }}
                   className="w-full h-full object-cover object-center will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#151B13] via-transparent to-transparent pointer-events-none" />

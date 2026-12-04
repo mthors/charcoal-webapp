@@ -17,28 +17,28 @@ const galleryItems: GalleryItem[] = [
     id: "macro-texture",
     title: "Dense carbonized charcoal grain",
     category: "Material",
-    imageSrc: "/images/gallery/charcoal-macro-texture.jpg",
+    imageSrc: "/images/gallery/charcoal-macro-texture.webp",
     gridClass: "md:col-span-8 aspect-[16/10]",
   },
   {
     id: "glowing-embers",
     title: "Steady heat dispersion and ember glow",
     category: "Combustion",
-    imageSrc: "/images/gallery/glowing-embers-macro.jpg",
+    imageSrc: "/images/gallery/glowing-embers-macro.webp",
     gridClass: "md:col-span-4 aspect-[4/5] md:aspect-auto",
   },
   {
     id: "black-texture",
-    title: "Compressed briquette surface finish",
+    title: "Granular carbonized charcoal texture",
     category: "Forming",
-    imageSrc: "/images/gallery/black-industrial-texture.jpg",
+    imageSrc: "/images/gallery/black-industrial-texture.webp",
     gridClass: "md:col-span-5 aspect-[4/3]",
   },
   {
     id: "pyrolysis-fire",
     title: "Controlled carbonization heat",
     category: "Kiln",
-    imageSrc: "/images/gallery/kiln-fire.jpg",
+    imageSrc: "/images/gallery/kiln-fire.webp",
     gridClass: "md:col-span-7 aspect-[16/10]",
   },
 ];
@@ -95,6 +95,9 @@ export const GallerySection: React.FC = () => {
                 src={item.imageSrc}
                 alt={item.title}
                 loading="lazy"
+                onError={(e) => {
+                  e.currentTarget.style.opacity = "0";
+                }}
                 className="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#080A07]/85 via-[#080A07]/15 to-transparent" />

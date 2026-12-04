@@ -64,13 +64,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
       {/* Full-Width Cinematic Ember Backdrop */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <ParallaxImage
-          src="/images/hero/hero-embers.jpg"
+          src="/images/hero/hero-embers.webp"
           alt=""
           speed={12}
           scaleFrom={1.12}
           scaleTo={1.04}
           className="w-full h-full"
-          imgClassName="opacity-50"
+          imgClassName="opacity-55 object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#080A07] via-[#080A07]/65 to-[#080A07]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(8,10,7,0.35)_0%,rgba(8,10,7,0.85)_100%)]" />

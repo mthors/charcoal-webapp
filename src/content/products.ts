@@ -14,7 +14,7 @@ export const productPlaceholders: ProductItem[] = [
     intendedUse: "shisha",
     description:
       "High density coconut charcoal cubes engineered for uniform heat distribution and minimal ash residue.",
-    imagePlaceholder: "/images/products/product-cube.webp",
+    imagePlaceholder: "/images/products/product-cube-charcoal.webp",
     status: "PLACEHOLDER",
   },
   {
@@ -24,7 +24,7 @@ export const productPlaceholders: ProductItem[] = [
     intendedUse: "bbq",
     description:
       "Consistent high temperature output suitable for grilling and restaurant culinary use.",
-    imagePlaceholder: "/images/products/product-hexagonal.webp",
+    imagePlaceholder: "/images/products/product-hexagonal-charcoal.webp",
     status: "PLACEHOLDER",
   },
   {
@@ -34,7 +34,7 @@ export const productPlaceholders: ProductItem[] = [
     intendedUse: "shisha",
     description:
       "Form-fitting briquettes tailored for heat management devices and specialty shisha setups.",
-    imagePlaceholder: "/images/products/product-finger.webp",
+    imagePlaceholder: "/images/products/product-finger-kaloud-charcoal.webp",
     status: "PLACEHOLDER",
   },
   {
@@ -44,7 +44,7 @@ export const productPlaceholders: ProductItem[] = [
     intendedUse: "custom",
     description:
       "Tailored mould and extrusion options manufactured to client specific dimensions and density targets.",
-    imagePlaceholder: "/images/products/product-custom.webp",
+    imagePlaceholder: "/images/products/product-custom-oem-charcoal.webp",
     status: "PLACEHOLDER",
   },
 ];

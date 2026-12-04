@@ -19,13 +19,13 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
       <div className="relative min-h-[60vh] lg:min-h-[68vh] w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 pointer-events-none">
           <ParallaxImage
-            src="/images/packaging/oem-luxury-box.jpg"
-            alt="Custom matte black private-label charcoal packaging concept"
+            src="/images/packaging/oem-premium-packaging.webp"
+            alt="Unbranded matte black rigid private-label charcoal packaging concept"
             speed={14}
             scaleFrom={1.14}
             scaleTo={1.04}
             className="w-full h-full"
-            imgClassName="opacity-55"
+            imgClassName="opacity-65 object-[50%_72%]"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-[#080A07] via-[#080A07]/60 to-[#080A07]" />
         </div>
@@ -120,7 +120,7 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
             >
               <div className="relative overflow-hidden rounded-[6px] bg-[#151B13] aspect-[4/3] lg:aspect-[5/4] border border-[rgba(224,215,184,0.12)]">
                 <ParallaxImage
-                  src="/images/packaging/export-carton.jpg"
+                  src="/images/packaging/export-carton.webp"
                   alt="Corrugated master export shipping cartons prepared for wholesale dispatch"
                   speed={9}
                   scaleFrom={1.11}

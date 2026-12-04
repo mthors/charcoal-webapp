@@ -18,7 +18,7 @@ export const AboutSection: React.FC = () => {
           <ScrollReveal variant="curtain" className="lg:col-span-7">
             <div className="relative overflow-hidden rounded-[6px] bg-[#151B13] aspect-[4/3] lg:aspect-[5/4] border border-[rgba(224,215,184,0.12)]">
               <ParallaxImage
-                src="/images/manufacturing/raw-coconut-shells.jpg"
+                src="/images/manufacturing/raw-coconut-shells.webp"
                 alt="Natural Indonesian coconut shells prepared for carbonization"
                 speed={10}
                 scaleFrom={1.12}

@@ -18,8 +18,8 @@ export const QualitySection: React.FC = () => {
             <ScrollReveal variant="curtain">
               <div className="relative overflow-hidden rounded-[6px] bg-[#151B13] aspect-[16/10] border border-[rgba(224,215,184,0.12)]">
                 <ParallaxImage
-                  src="/images/manufacturing/factory-production.jpg"
-                  alt="Industrial briquette forming and controlled drying production line"
+                  src="/images/manufacturing/factory-production.webp"
+                  alt="Rows of pressed black coconut charcoal briquettes on steel drying trays"
                   speed={8}
                   scaleFrom={1.1}
                   scaleTo={1.03}
@@ -37,9 +37,12 @@ export const QualitySection: React.FC = () => {
                 <div className="relative overflow-hidden rounded-[6px] bg-[#151B13] aspect-[16/9] border border-[rgba(224,215,184,0.12)]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/images/quality/lab-quality-inspection.jpg"
-                    alt="Batch inspection and laboratory quality verification"
+                    src="/images/quality/quality-inspection.webp"
+                    alt="Inspector checking coconut charcoal briquette cube dimensions with a caliper"
                     loading="lazy"
+                    onError={(e) => {
+                      e.currentTarget.style.opacity = "0";
+                    }}
                     className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
                   />
                 </div>
