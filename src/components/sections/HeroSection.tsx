@@ -163,7 +163,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
           scaleFrom={1.06}
           scaleTo={1.14}
           className="w-full h-full"
-          imgClassName="opacity-100 object-[64%_bottom] sm:object-bottom"
+          imgClassName="opacity-100 object-[75%_bottom] sm:object-bottom"
         />
         {/* Subtle top/bottom edge feathers preserving full studio clarity on the bowl and cubes */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A0C09]/65 via-transparent via-35% to-[#0A0C09]/90" />

@@ -93,6 +93,9 @@ export const ParallaxImage: React.FC<ParallaxImageProps> = ({
     return () => mm.revert();
   }, [speed, scaleFrom, scaleTo]);
 
+  const hasExplicitObjectPosition =
+    /\bobject-(?:center|top|bottom|left|right|\[)/.test(imgClassName);
+
   return (
     <div ref={wrapperRef} className={`overflow-hidden bg-[#10150F] ${className}`}>
       {!hasError ? (
@@ -105,7 +108,9 @@ export const ParallaxImage: React.FC<ParallaxImageProps> = ({
           loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : "auto"}
           onError={() => setHasError(true)}
-          className={`w-full h-full object-cover object-center will-change-transform ${imgClassName}`}
+          className={`w-full h-full object-cover ${
+            hasExplicitObjectPosition ? "" : "object-center"
+          } will-change-transform ${imgClassName}`}
         />
       ) : (
         <div
