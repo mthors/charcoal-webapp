@@ -26,11 +26,14 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  name: "[COMPANY NAME]",
+  // Provisional public-facing brand name (not a finalized legal entity name).
+  // Update this single value to rename the brand across header, footer, metadata, and sections.
+  name: "Carboras Charcoal",
   tagline: "Indonesian Coconut-Shell Shisha Charcoal Manufacturer",
   description:
-    "Indonesian manufacturer of coconut-shell shisha charcoal cube briquettes for international B2B distributors, wholesalers, and OEM private-label brands.",
-  location: "[LOCATION, INDONESIA]",
+    "Carboras Charcoal manufactures coconut-shell shisha charcoal cube briquettes in Sidoarjo, Jawa Timur, Indonesia for international B2B distributors, wholesalers, and OEM private-label brands.",
+  // Public-facing regional location only; update here once management confirms exact business address.
+  location: "Sidoarjo, Jawa Timur, Indonesia",
   language: "en",
   contact: {
     // WhatsApp number must be verified digits only before rendering a live contact link.

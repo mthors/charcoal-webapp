@@ -1,3 +1,5 @@
+import { siteConfig } from "@/config/site";
+
 /**
  * Placeholder Content Structure
  * Following CONTENT_AND_ASSET_GUIDE.md and antislop guidelines:
@@ -20,8 +22,7 @@ export const siteContent = {
   about: {
     eyebrow: "About The Manufacturer",
     title: "Dedicated Production and Export Infrastructure",
-    description:
-      "[COMPANY NAME] operates manufacturing facilities in Indonesia, producing charcoal briquettes from 100% natural coconut shells.",
+    description: `${siteConfig.name} operates manufacturing facilities in Indonesia, producing charcoal briquettes from 100% natural coconut shells.`,
     highlights: [
       {
         label: "Raw Material",

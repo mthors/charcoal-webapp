@@ -13,6 +13,19 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: `${siteConfig.name} | ${siteConfig.tagline}`,
   description: siteConfig.description,
+  keywords: [
+    siteConfig.name,
+    "coconut charcoal manufacturer Indonesia",
+    "coconut shell shisha charcoal",
+    "shisha charcoal cubes",
+    siteConfig.location,
+  ],
+  openGraph: {
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
+    description: siteConfig.description,
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

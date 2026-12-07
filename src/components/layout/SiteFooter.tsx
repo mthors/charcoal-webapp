@@ -49,7 +49,7 @@ export const SiteFooter: React.FC = () => {
               {siteConfig.name}
             </span>
             <p className="text-sm text-[#B8B0A0] leading-[1.65]">
-              Indonesian coconut-shell shisha charcoal cube manufacturer for wholesale supply and OEM private-label brands.
+              Indonesian coconut-shell charcoal manufacturer for wholesale supply and OEM private-label brands.
             </p>
             <p className="text-xs uppercase tracking-[0.16em] text-[#D6AD4D]">
               {siteConfig.location}
@@ -82,10 +82,7 @@ export const SiteFooter: React.FC = () => {
 
         <div className="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#B8B0A0]">
           <p>
-            &copy; {currentYear} {siteConfig.name}. All rights reserved.
-          </p>
-          <p>
-            M1B Prototype. Unconfirmed company facts, specifications, and conceptual visuals remain marked as placeholders.
+            &copy; {currentYear} {siteConfig.name}. All Rights Reserved.
           </p>
         </div>
       </div>

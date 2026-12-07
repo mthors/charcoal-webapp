@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { ParallaxImage } from "@/components/motion/ParallaxImage";
+import { siteConfig } from "@/config/site";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -117,6 +118,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             Start a Conversation
           </button>
         </div>
+
+        <p
+          data-reveal
+          className="mt-7 text-xs uppercase tracking-[0.2em] text-[#B8B0A0]"
+        >
+          {siteConfig.location}
+        </p>
       </ScrollReveal>
     </section>
   );
