@@ -20,7 +20,7 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
         <div className="absolute inset-0 z-0 pointer-events-none">
           <ParallaxImage
             src="/images/packaging/oem-premium-packaging.webp"
-            alt="Unbranded matte black rigid private-label charcoal packaging concept"
+            alt="Unbranded matte black rigid private-label shisha charcoal cube packaging concept"
             speed={14}
             scaleFrom={1.12}
             scaleTo={1.03}
@@ -52,7 +52,7 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
             data-reveal
             className="text-sm sm:text-lg text-[#E5DFD2] leading-[1.6] max-w-xl mx-auto"
           >
-            From custom briquette geometry to branded retail boxes and master cartons, tailored around your distribution market.
+            From private-label retail boxes for shisha charcoal cubes to bulk master export cartons, tailored around your distribution market.
           </p>
         </ScrollReveal>
       </div>
@@ -91,15 +91,15 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
             >
               <li className="flex items-baseline gap-3">
                 <span className="text-xs font-semibold text-[#D6AD4D]">01</span>
-                <span>Custom briquette shapes and density calibration</span>
+                <span>Private-label retail boxes and protective inner wrap for cube briquettes</span>
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="text-xs font-semibold text-[#D6AD4D]">02</span>
-                <span>Private-label retail boxes and protective inner wrap</span>
+                <span>Bulk and master export cartons [CONFIRM PACK WEIGHTS]</span>
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="text-xs font-semibold text-[#D6AD4D]">03</span>
-                <span>Bulk and master export cartons [CONFIRM PACK WEIGHTS]</span>
+                <span>Custom manufacturing specifications discussed on direct inquiry</span>
               </li>
             </ul>
 

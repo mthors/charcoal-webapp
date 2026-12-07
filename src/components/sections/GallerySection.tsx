@@ -14,34 +14,34 @@ interface GalleryItem {
 
 const galleryItems: GalleryItem[] = [
   {
-    id: "macro-texture",
-    title: "Dense carbonized charcoal grain",
-    category: "Material",
-    imageSrc: "/images/gallery/charcoal-macro-texture.webp",
+    id: "cube-macro",
+    title: "Dense coconut-shell charcoal cube texture",
+    category: "Cube Macro",
+    imageSrc: "/images/gallery/gallery-cube-macro.webp",
     gridClass:
       "col-span-2 aspect-[16/10] md:col-span-7 md:aspect-auto md:h-[380px] lg:h-[520px]",
   },
   {
-    id: "glowing-embers",
-    title: "Steady heat dispersion and ember glow",
-    category: "Combustion",
-    imageSrc: "/images/gallery/glowing-embers-macro.webp",
+    id: "shisha-bowl",
+    title: "Shisha bowl and heated cube application",
+    category: "Shisha Application",
+    imageSrc: "/images/gallery/gallery-shisha-bowl.webp",
     gridClass:
       "col-span-1 aspect-[4/3] md:col-span-5 md:aspect-auto md:h-[380px] lg:h-[520px]",
   },
   {
-    id: "black-texture",
-    title: "Granular carbonized charcoal texture",
-    category: "Forming",
-    imageSrc: "/images/gallery/black-industrial-texture.webp",
+    id: "coconut-carbon",
+    title: "From coconut shell to precision cube briquettes",
+    category: "Raw Material",
+    imageSrc: "/images/gallery/gallery-coconut-carbon.webp",
     gridClass:
       "col-span-1 aspect-[4/3] md:col-span-5 md:aspect-auto md:h-[340px] lg:h-[460px]",
   },
   {
-    id: "pyrolysis-fire",
-    title: "Controlled carbonization heat",
-    category: "Kiln",
-    imageSrc: "/images/gallery/kiln-fire.webp",
+    id: "cube-presentation",
+    title: "Uniform black cube geometry and finish",
+    category: "Product Presentation",
+    imageSrc: "/images/products/product-cube-charcoal.webp",
     gridClass:
       "col-span-2 aspect-[16/10] md:col-span-7 md:aspect-auto md:h-[340px] lg:h-[460px]",
   },
@@ -56,7 +56,7 @@ export const GallerySection: React.FC = () => {
   return (
     <section
       id="gallery"
-      aria-label="Material and Production Gallery"
+      aria-label="Shisha Charcoal Visual Gallery"
       className="w-full bg-[#0A0C09] overflow-hidden border-t border-[rgba(235,224,198,0.12)]"
     >
       {/* Compact Header Strip */}
@@ -70,11 +70,11 @@ export const GallerySection: React.FC = () => {
               Visual Study
             </p>
             <h2 className="text-[clamp(1.75rem,3.6vw,3.25rem)] font-medium tracking-[-0.02em] text-[#F2EEE5] leading-[1.08]">
-              Texture, fire, and finished form.
+              Coconut carbon, cube geometry, and shisha heat.
             </h2>
           </div>
           <p data-reveal className="text-sm text-[#B8B0A0] max-w-sm leading-[1.55]">
-            Select any frame to inspect full size. Provisional concept photography pending final factory assets.
+            Select any frame to inspect full size. Conceptual studio visuals pending final company photography.
           </p>
         </ScrollReveal>
       </div>

@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 
 const footerLinks = [
   { name: "Origin", href: "#about" },
-  { name: "Shapes", href: "#products" },
+  { name: "Product", href: "#products" },
   { name: "OEM", href: "#oem" },
   { name: "Quality", href: "#quality" },
   { name: "Gallery", href: "#gallery" },
@@ -49,7 +49,7 @@ export const SiteFooter: React.FC = () => {
               {siteConfig.name}
             </span>
             <p className="text-sm text-[#B8B0A0] leading-[1.65]">
-              Indonesian coconut charcoal briquette manufacturer for wholesale supply and OEM private-label brands.
+              Indonesian coconut-shell shisha charcoal cube manufacturer for wholesale supply and OEM private-label brands.
             </p>
             <p className="text-xs uppercase tracking-[0.16em] text-[#D6AD4D]">
               {siteConfig.location}
@@ -85,7 +85,7 @@ export const SiteFooter: React.FC = () => {
             &copy; {currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <p>
-            M1A Revision 5.1 Prototype. Unconfirmed company facts and specs remain marked as placeholders.
+            M1B Prototype. Unconfirmed company facts, specifications, and conceptual visuals remain marked as placeholders.
           </p>
         </div>
       </div>

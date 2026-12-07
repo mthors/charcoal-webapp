@@ -8,12 +8,12 @@
 
 export const siteContent = {
   hero: {
-    eyebrow: "Indonesian Coconut Charcoal Manufacturer",
-    title: "Precision Crafted Coconut Charcoal Briquettes",
+    eyebrow: "Indonesian Coconut Charcoal",
+    title: "Pure Coconut Charcoal. Refined by Nature.",
     description:
-      "Export grade coconut charcoal produced in Indonesia for global distributors, wholesalers, and private label brands.",
-    primaryCtaLabel: "Inquire via WhatsApp",
-    secondaryCtaLabel: "View Capabilities",
+      "Premium coconut shell charcoal, crafted with precision and consistency.",
+    primaryCtaLabel: "Discuss Requirements on WhatsApp",
+    secondaryCtaLabel: "View Flagship Product",
     status: "PLACEHOLDER",
   },
 
@@ -30,8 +30,8 @@ export const siteContent = {
       },
       {
         label: "Production Focus",
-        value: "Shisha and Barbecue Grades",
-        note: "Engineered for low ash and consistent heat",
+        value: "Coconut-Shell Shisha Charcoal Cubes",
+        note: "Primary export format for global distributors",
       },
       {
         label: "Export Markets",
@@ -74,11 +74,11 @@ export const siteContent = {
   },
 
   contact: {
-    eyebrow: "Direct Consultation",
-    title: "Discuss Your Sourcing and OEM Requirements",
+    eyebrow: "LET'S WORK TOGETHER",
+    title: "Ready to Build Your Charcoal Brand?",
     description:
-      "Connect directly with our export team via WhatsApp to discuss current production capacity, custom shapes, or sample dispatch.",
-    ctaLabel: "Start WhatsApp Discussion",
-    status: "PLACEHOLDER",
+      "Whether you're looking for a reliable manufacturing partner or exploring custom charcoal solutions, let's discuss how we can bring your vision to life.",
+    ctaLabel: "Start a Conversation",
+    status: "APPROVED",
   },
 };

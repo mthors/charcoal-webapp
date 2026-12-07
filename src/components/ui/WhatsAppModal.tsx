@@ -79,7 +79,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
         {isConfigured ? (
           <div>
             <p className="text-sm text-[#A7A79A] mb-6 leading-relaxed">
-              Connect directly with our export team to discuss product specifications, custom briquette shapes, container load estimates, and private label requirements.
+              Connect directly with our export team to discuss coconut-shell shisha charcoal cube briquettes, packaging formats, and private-label requirements.
             </p>
             <a
               href={`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(

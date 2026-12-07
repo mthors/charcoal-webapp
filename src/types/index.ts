@@ -6,7 +6,7 @@ export interface ProductItem {
   id: string;
   name: string;
   shape: string;
-  intendedUse: "shisha" | "bbq" | "industrial" | "custom";
+  intendedUse: "shisha" | "standard" | "custom";
   description: string;
   dimensions?: string;
   specifications?: {

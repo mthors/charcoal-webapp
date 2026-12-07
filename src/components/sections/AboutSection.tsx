@@ -55,14 +55,14 @@ export const AboutSection: React.FC = () => {
               data-reveal
               className="text-sm sm:text-base text-[#B8B0A0] leading-[1.68] mb-3.5 lg:mb-4"
             >
-              {siteConfig.name} manufactures export-grade coconut charcoal briquettes directly in Indonesia for international wholesalers and private-label brands.
+              {siteConfig.name} is an Indonesian manufacturer focused on coconut-shell shisha charcoal cube briquettes for international B2B distributors and private-label brands.
             </p>
 
             <p
               data-reveal
               className="text-sm sm:text-base text-[#B8B0A0] leading-[1.68] mb-6 lg:mb-9"
             >
-              Every production run starts with graded coconut shell raw material, processed for clean ignition, steady heat, and consistent shape.
+              Production begins with natural coconut shells, selected and processed to deliver consistent cube geometry and dependable charcoal quality for global export markets.
             </p>
 
             <dl

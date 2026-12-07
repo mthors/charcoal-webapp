@@ -19,7 +19,7 @@ export const QualitySection: React.FC = () => {
         >
           <ParallaxImage
             src="/images/manufacturing/factory-production.webp"
-            alt="Rows of pressed black coconut charcoal briquettes on steel drying trays"
+            alt="Conceptual industrial view of pressed coconut-shell shisha charcoal cubes on steel drying trays"
             speed={10}
             scaleFrom={1.11}
             scaleTo={1.03}
@@ -58,7 +58,7 @@ export const QualitySection: React.FC = () => {
               data-reveal
               className="text-sm sm:text-base text-[#B8B0A0] leading-[1.68] mb-6 lg:mb-8"
             >
-              Consistent export charcoal depends on repeatable screening, compaction, and controlled drying across every production run.
+              Consistent shisha charcoal supply depends on disciplined raw-material handling, uniform cube forming, and batch inspection prior to export dispatch.
             </p>
 
             <div
@@ -67,19 +67,19 @@ export const QualitySection: React.FC = () => {
             >
               <div>
                 <h3 className="text-sm font-semibold text-[#F2EEE5] mb-1">
-                  Material screening
+                  Coconut-shell material focus
                 </h3>
                 <p className="text-sm text-[#B8B0A0] leading-[1.6]">
-                  Raw coconut shell charcoal is graded before milling and pressing to keep ash and odor low.
+                  Production centers on natural Indonesian coconut shells prepared for clean shisha charcoal manufacturing.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-sm font-semibold text-[#F2EEE5] mb-1">
-                  Controlled drying and compaction
+                  Uniform cube forming
                 </h3>
                 <p className="text-sm text-[#B8B0A0] leading-[1.6]">
-                  Uniform forming and oven drying help briquettes hold shape during transit and ignition.
+                  Controlled forming and drying support consistent cube geometry across commercial export orders.
                 </p>
               </div>
             </div>
@@ -140,7 +140,7 @@ export const QualitySection: React.FC = () => {
         >
           <ParallaxImage
             src="/images/quality/quality-inspection.webp"
-            alt="Inspector checking coconut charcoal briquette cube dimensions with a caliper"
+            alt="Conceptual inspection view checking coconut-shell shisha charcoal cube dimensions with a caliper"
             speed={9}
             scaleFrom={1.1}
             scaleTo={1.03}

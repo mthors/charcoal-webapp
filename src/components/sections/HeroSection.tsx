@@ -14,7 +14,7 @@ interface HeroSectionProps {
 export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
   const sectionRef = useRef<HTMLElement>(null);
   const bgIntroRef = useRef<HTMLDivElement>(null);
-  const ambientEmberRef = useRef<HTMLDivElement>(null);
+  const ambientGlowRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const scrollCueRef = useRef<HTMLAnchorElement>(null);
   const scrollLineRef = useRef<HTMLSpanElement>(null);
@@ -23,7 +23,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
     const section = sectionRef.current;
     const content = contentRef.current;
     const bgIntro = bgIntroRef.current;
-    const ambientEmber = ambientEmberRef.current;
+    const ambientGlow = ambientGlowRef.current;
     const scrollCue = scrollCueRef.current;
     const scrollLine = scrollLineRef.current;
     if (!section || !content) return;
@@ -37,16 +37,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       if (bgIntro) {
         introTl.fromTo(
           bgIntro,
-          { scale: 1.07, opacity: 0.72 },
-          { scale: 1, opacity: 1, duration: 1.6, ease: "power2.out" },
+          { scale: 1.06, opacity: 0.78 },
+          { scale: 1, opacity: 1, duration: 1.5, ease: "power2.out" },
           0
         );
       }
 
       introTl.fromTo(
         content.querySelectorAll("[data-hero-reveal]"),
-        { y: 26, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.95, stagger: 0.13 },
+        { y: 24, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.9, stagger: 0.12 },
         0.15
       );
 
@@ -93,18 +93,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
         });
       }
 
-      // 3. Subtle continuous ambient ember warmth (paused when hero is off-screen)
+      // 3. Subtle continuous ambient warmth (paused when hero is off-screen)
       const ambientTweens: gsap.core.Tween[] = [];
 
-      if (ambientEmber) {
+      if (ambientGlow) {
         ambientTweens.push(
           gsap.fromTo(
-            ambientEmber,
-            { opacity: 0.14, scale: 0.97 },
+            ambientGlow,
+            { opacity: 0.1, scale: 0.97 },
             {
-              opacity: 0.26,
+              opacity: 0.2,
               scale: 1.04,
-              duration: 5.5,
+              duration: 6,
               repeat: -1,
               yoyo: true,
               ease: "sine.inOut",
@@ -153,54 +153,55 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
       aria-label="Hero"
       className="relative min-h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden bg-[#0A0C09]"
     >
-      {/* Full-bleed cinematic charcoal background */}
+      {/* Full-bleed dark studio shisha charcoal cube photography */}
       <div ref={bgIntroRef} className="absolute inset-0 z-0 pointer-events-none">
         <ParallaxImage
-          src="/images/hero/hero-charcoal-briquettes.webp"
-          alt="Dense bed of black charcoal briquettes glowing intensely red-hot and orange from within"
+          src="/images/hero/hero-shisha-charcoal.webp"
+          alt="Matte-black coconut-shell shisha charcoal cube briquettes beside a minimalist black ceramic shisha bowl with glowing cubes"
           priority
-          speed={16}
-          scaleFrom={1.08}
-          scaleTo={1.16}
+          speed={14}
+          scaleFrom={1.06}
+          scaleTo={1.14}
           className="w-full h-full"
-          imgClassName="opacity-100 object-center"
+          imgClassName="opacity-100 object-[64%_bottom] sm:object-bottom"
         />
-        {/* Subtle top/bottom edge feathers for header legibility and seamless transition into #about */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0C09]/50 via-transparent via-30% to-[#0A0C09]" />
-        {/* Localized center radial backdrop behind typography only, keeping surrounding red-hot briquettes at full intensity */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_42%_at_50%_50%,rgba(10,12,9,0.72)_0%,rgba(10,12,9,0.38)_54%,transparent_100%)]" />
-        {/* Subtle ambient ember warmth layer (paused off-screen, disabled on reduced motion) */}
+        {/* Subtle top/bottom edge feathers preserving full studio clarity on the bowl and cubes */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0C09]/65 via-transparent via-35% to-[#0A0C09]/90" />
+        {/* Localized upper-center radial contrast behind typography only */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_54%_42%_at_50%_40%,rgba(10,12,9,0.68)_0%,rgba(10,12,9,0.28)_58%,transparent_100%)]" />
+        {/* Restrained warm brass-amber ambient studio glow (paused off-screen) */}
         <div
-          ref={ambientEmberRef}
+          ref={ambientGlowRef}
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-[-12%] mx-auto w-[72vw] max-w-[820px] h-[38vh] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(228,90,50,0.34)_0%,rgba(214,173,77,0.12)_45%,transparent_75%)] blur-3xl opacity-15 pointer-events-none"
+          className="absolute inset-x-0 bottom-[-10%] mx-auto w-[64vw] max-w-[760px] h-[32vh] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(214,173,77,0.28)_0%,rgba(228,90,50,0.12)_48%,transparent_76%)] blur-3xl opacity-12 pointer-events-none"
         />
       </div>
 
-      {/* Centered Editorial Typography */}
+      {/* Centered Editorial Typography positioned cleanly above the lower studio subject */}
       <div
         ref={contentRef}
-        className="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 pt-28 pb-24 text-center flex flex-col items-center will-change-transform"
+        className="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 pt-24 pb-36 sm:pb-44 text-center flex flex-col items-center will-change-transform"
       >
         <p
           data-hero-reveal
-          className="text-xs sm:text-[13px] uppercase tracking-[0.26em] font-semibold text-[#D6AD4D] mb-6"
+          className="text-xs sm:text-[13px] uppercase tracking-[0.26em] font-semibold text-[#D6AD4D] mb-5"
         >
-          Indonesian Charcoal Manufacturer
+          Indonesian Coconut Charcoal
         </p>
 
         <h1
           data-hero-reveal
-          className="text-[clamp(2.6rem,6.8vw,5.75rem)] font-medium tracking-[-0.025em] text-[#F2EEE5] leading-[1.06] mb-7"
+          className="text-[clamp(2.4rem,6.4vw,5.4rem)] font-medium tracking-[-0.025em] text-[#F2EEE5] leading-[1.06] mb-6"
         >
-          Pure coconut charcoal, crafted for global brands.
+          Pure Coconut Charcoal.
+          <span className="block">Refined by Nature.</span>
         </h1>
 
         <p
           data-hero-reveal
-          className="text-base sm:text-lg text-[#E5DFD2] leading-[1.65] max-w-xl mb-11 font-normal"
+          className="text-base sm:text-lg text-[#E5DFD2] leading-[1.65] max-w-xl mb-10 font-normal"
         >
-          Direct Indonesian manufacturing for shisha, barbecue, and custom OEM private-label briquettes.
+          Premium coconut shell charcoal, crafted with precision and consistency.
         </p>
 
         <div
@@ -216,10 +217,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
           </button>
 
           <a
-            href="#about"
-            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium tracking-wide text-[#F2EEE5] border border-[rgba(235,224,198,0.34)] bg-[#0A0C09]/50 hover:bg-[#161E15]/85 hover:border-[#D6AD4D]/70 transition-all duration-200"
+            href="#products"
+            className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium tracking-wide text-[#F2EEE5] border border-[rgba(235,224,198,0.34)] bg-[#0A0C09]/55 hover:bg-[#161E15]/85 hover:border-[#D6AD4D]/70 transition-all duration-200"
           >
-            View Our Craft
+            View Flagship Product
           </a>
         </div>
       </div>
@@ -229,13 +230,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenWhatsApp }) => {
         ref={scrollCueRef}
         href="#about"
         aria-label="Scroll to manufacturer introduction"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-[#B8B0A0] hover:text-[#F2EEE5] transition-colors min-h-[44px] justify-center px-4"
+        className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-[#B8B0A0] hover:text-[#F2EEE5] transition-colors min-h-[44px] justify-center px-4"
       >
         <span className="text-[11px] uppercase tracking-[0.22em]">Scroll</span>
         <span
           ref={scrollLineRef}
           aria-hidden="true"
-          className="block w-px h-8 bg-gradient-to-b from-[#D6AD4D] to-transparent"
+          className="block w-px h-7 bg-gradient-to-b from-[#D6AD4D] to-transparent"
         />
       </a>
     </section>

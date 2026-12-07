@@ -9,7 +9,7 @@ interface SiteHeaderProps {
 
 const navItems = [
   { name: "Origin", href: "#about", id: "about" },
-  { name: "Shapes", href: "#products", id: "products" },
+  { name: "Product", href: "#products", id: "products" },
   { name: "OEM", href: "#oem", id: "oem" },
   { name: "Quality", href: "#quality", id: "quality" },
   { name: "Gallery", href: "#gallery", id: "gallery" },

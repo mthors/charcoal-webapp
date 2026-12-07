@@ -27,16 +27,16 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   name: "[COMPANY NAME]",
-  tagline: "Premium Indonesian Charcoal Briquettes",
+  tagline: "Indonesian Coconut-Shell Shisha Charcoal Manufacturer",
   description:
-    "Manufacturer and exporter of high-grade coconut charcoal briquettes for shisha and barbecue. Custom shapes, specifications, and OEM private label packaging.",
+    "Indonesian manufacturer of coconut-shell shisha charcoal cube briquettes for international B2B distributors, wholesalers, and OEM private-label brands.",
   location: "[LOCATION, INDONESIA]",
   language: "en",
   contact: {
     // WhatsApp number must be verified digits only before rendering a live contact link.
     whatsappNumber: "", // Owner must supply international digits only (e.g., 6281234567890)
     defaultMessage:
-      "Hello, I would like to discuss your charcoal products and OEM options.",
+      "Hello, I would like to discuss your coconut-shell shisha charcoal cube briquettes and OEM options.",
   },
   navigation: [
     { name: "About", href: "#about" },

@@ -64,13 +64,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
       {/* Full-Height Vivid Glowing Ember Backdrop */}
       <div className="absolute inset-0 z-0 pointer-events-none">
         <ParallaxImage
-          src="/images/hero/hero-embers.webp"
+          src="/images/hero/contact-shisha-cubes.webp"
           alt=""
-          speed={14}
-          scaleFrom={1.12}
+          speed={12}
+          scaleFrom={1.1}
           scaleTo={1.03}
           className="w-full h-full"
-          imgClassName="opacity-95 object-center"
+          imgClassName="opacity-95 object-bottom"
         />
         {/* Edge feathers + localized center radial backdrop behind typography only */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A0C09]/80 via-transparent via-25% to-[#0A0C09]" />
@@ -91,21 +91,21 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           data-reveal
           className="text-xs uppercase tracking-[0.24em] font-semibold text-[#D6AD4D] mb-3 lg:mb-4"
         >
-          Direct Inquiry
+          LET&apos;S WORK TOGETHER
         </p>
 
         <h2
           data-reveal
           className="text-[clamp(1.85rem,4.8vw,4.35rem)] font-medium tracking-[-0.025em] text-[#F2EEE5] leading-[1.08] mb-4 lg:mb-5"
         >
-          Ready to discuss your charcoal sourcing or OEM brief?
+          Ready to Build Your Charcoal Brand?
         </h2>
 
         <p
           data-reveal
           className="text-sm sm:text-lg text-[#E5DFD2] leading-[1.6] max-w-xl mb-8 lg:mb-10"
         >
-          Speak directly with our Indonesian export team on WhatsApp about briquette shapes, private-label packaging, and sample requests.
+          Whether you&apos;re looking for a reliable manufacturing partner or exploring custom charcoal solutions, let&apos;s discuss how we can bring your vision to life.
         </p>
 
         <div data-reveal className="w-full sm:w-auto">
@@ -114,7 +114,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             onClick={onOpenWhatsApp}
             className="w-full sm:w-auto min-h-[52px] inline-flex items-center justify-center px-9 py-4 rounded-full text-sm font-semibold tracking-wide text-[#0A0C09] bg-[#D6AD4D] hover:bg-[#E4C472] active:scale-[0.99] transition-all duration-200 shadow-[0_10px_34px_rgba(214,173,77,0.32)]"
           >
-            Contact Us on WhatsApp
+            Start a Conversation
           </button>
         </div>
       </ScrollReveal>
