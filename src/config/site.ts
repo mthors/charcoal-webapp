@@ -42,10 +42,9 @@ export const siteConfig: SiteConfig = {
       "Hello, I would like to discuss your coconut-shell shisha charcoal cube briquettes and OEM options.",
   },
   navigation: [
-    { name: "About", href: "#about" },
-    { name: "Capabilities", href: "#capabilities" },
-    { name: "Products", href: "#products" },
-    { name: "OEM & Packaging", href: "#oem" },
+    { name: "Origin", href: "#about" },
+    { name: "Product", href: "#products" },
+    { name: "OEM", href: "#oem" },
     { name: "Quality", href: "#quality" },
     { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },

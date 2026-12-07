@@ -271,8 +271,8 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                     <dt className="text-[11px] uppercase tracking-[0.18em] text-[#B8B0A0] mb-0.5">
                       Specifications &amp; Sizing
                     </dt>
-                    <dd className="text-xs text-[#D6AD4D] font-medium">
-                      [DIMENSIONS &amp; TECHNICAL SPECIFICATIONS PENDING CONFIRMATION]
+                    <dd className="text-sm text-[#D6AD4D] font-medium">
+                      Available upon direct inquiry
                     </dd>
                   </div>
                 </dl>

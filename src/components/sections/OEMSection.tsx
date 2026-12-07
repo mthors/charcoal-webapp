@@ -95,7 +95,7 @@ export const OEMSection: React.FC<OEMSectionProps> = ({ onOpenWhatsApp }) => {
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="text-xs font-semibold text-[#D6AD4D]">02</span>
-                <span>Bulk and master export cartons [CONFIRM PACK WEIGHTS]</span>
+                <span>Bulk and master export cartons tailored to order requirements</span>
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="text-xs font-semibold text-[#D6AD4D]">03</span>

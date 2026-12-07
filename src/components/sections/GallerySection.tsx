@@ -74,7 +74,7 @@ export const GallerySection: React.FC = () => {
             </h2>
           </div>
           <p data-reveal className="text-sm text-[#B8B0A0] max-w-sm leading-[1.55]">
-            Select any frame to inspect full size. Conceptual studio visuals pending final company photography.
+            Select any frame to inspect full size. Visuals shown are conceptual studio references.
           </p>
         </ScrollReveal>
       </div>

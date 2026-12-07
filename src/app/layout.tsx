@@ -13,6 +13,9 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: `${siteConfig.name} | ${siteConfig.tagline}`,
   description: siteConfig.description,
+  icons: {
+    icon: "/favicon.ico",
+  },
   keywords: [
     siteConfig.name,
     "coconut charcoal manufacturer Indonesia",
@@ -25,6 +28,11 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
+    description: siteConfig.description,
   },
 };
 

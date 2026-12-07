@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect } from "react";
-import { siteConfig } from "@/config/site";
+import { getWhatsAppUrl } from "@/config/site";
 
 interface WhatsAppModalProps {
   isOpen: boolean;
@@ -25,7 +25,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
 
   if (!isOpen) return null;
 
-  const isConfigured = Boolean(siteConfig.contact.whatsappNumber);
+  const whatsappUrl = getWhatsAppUrl();
+  const isConfigured = Boolean(whatsappUrl);
 
   return (
     <div
@@ -82,9 +83,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ isOpen, onClose })
               Connect directly with our export team to discuss coconut-shell shisha charcoal cube briquettes, packaging formats, and private-label requirements.
             </p>
             <a
-              href={`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(
-                siteConfig.contact.defaultMessage
-              )}`}
+              href={whatsappUrl ?? "#contact"}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-[#D6AD4D] text-[#0A0C09] font-semibold text-sm hover:bg-[#E4C472] transition-colors cursor-pointer"

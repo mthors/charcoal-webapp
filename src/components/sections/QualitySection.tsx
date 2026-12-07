@@ -124,10 +124,10 @@ export const QualitySection: React.FC = () => {
               className="p-4 sm:p-5 rounded-[6px] bg-[#161E15]/90 border border-[rgba(235,224,198,0.14)]"
             >
               <p className="text-[11px] uppercase tracking-[0.18em] text-[#D6AD4D] font-semibold mb-1">
-                Verification Note
+                Documentation &amp; Visual Note
               </p>
               <p className="text-xs text-[#B8B0A0] leading-[1.6]">
-                [VERIFY CERTIFICATIONS &amp; LABORATORY TEST REPORTS PRIOR TO PUBLICATION]
+                Laboratory test reports and export documentation are supplied per confirmed commercial order. Production visuals shown are conceptual references.
               </p>
             </div>
           </ScrollReveal>
